@@ -1,43 +1,40 @@
 # 🩺 Ovarian Disease Classification Using YOLO
 
-### A Comparative Deep Learning Study for Multi-Class Ovarian Disease Classification Using Ultrasound Images
+### Comparative Analysis of YOLOv8, YOLOv11 and YOLOv12 for Ultrasound Image Classification
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
-[![Deep Learning](https://img.shields.io/badge/Domain-Deep%20Learning-orange)]()
-[![Computer Vision](https://img.shields.io/badge/Computer%20Vision-YOLO-green)]()
-[![Jupyter](https://img.shields.io/badge/Platform-Jupyter%20Notebook-orange?logo=jupyter)]()
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Deep Learning](https://img.shields.io/badge/Domain-Deep%20Learning-orange)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-YOLO-green)
+![Jupyter](https://img.shields.io/badge/Platform-Jupyter%20Notebook-orange?logo=jupyter)
 
 ## 📌 Project Overview
 
-This project presents a comparative study of YOLO-based deep learning architectures for multi-class ovarian disease classification using ultrasound images.
+Ovarian diseases can present different characteristics in ultrasound images, making accurate image classification an important research problem.
 
-The study evaluates three classification models:
+This project presents a comparative study of three YOLO-based deep learning classification architectures: YOLOv8-cls, YOLOv11-cls and YOLOv12-cls.
 
-- YOLOv8-cls
-- YOLOv11-cls
-- YOLOv12-cls
+The models are evaluated using the MMOTU (Multi-Modality Ovarian Tumor Ultrasound) dataset to investigate their performance in multi-class ovarian disease classification.
 
-All three architectures are evaluated using the MMOTU (Multi-Modality Ovarian Tumor Ultrasound) dataset under identical experimental conditions.
+The study focuses on image preprocessing, model training, evaluation and comparative performance analysis.
 
-The primary objective is to compare model performance and identify the most effective architecture among the evaluated models.
-
-## 🎯 Objectives
+## 🎯 Project Objectives
 
 - Develop deep learning models for multi-class ovarian disease classification.
-- Compare YOLOv8, YOLOv11 and YOLOv12 classification architectures.
-- Apply image preprocessing and data augmentation techniques.
-- Evaluate model performance using multiple classification metrics.
-- Analyze experimental results to identify the best-performing model.
+- Implement YOLOv8, YOLOv11 and YOLOv12 classification architectures.
+- Apply image preprocessing and augmentation techniques.
+- Evaluate models using multiple classification metrics.
+- Compare model performance under identical experimental conditions.
+- Identify the best-performing model among the evaluated architectures.
 
 ## 📂 Dataset
 
 **MMOTU – Multi-Modality Ovarian Tumor Ultrasound Dataset**
 
-| Dataset Information | Details |
+| Dataset Attribute | Details |
 |---|---|
 | Total Images | 1,416 |
 | Number of Classes | 7 |
-| Image Type | Ultrasound Images |
+| Image Type | Ultrasound |
 | Image Resolution | 224 × 224 pixels |
 
 ### Classification Categories
@@ -52,31 +49,33 @@ The primary objective is to compare model performance and identify the most effe
 
 ## ⚙️ Data Preprocessing
 
-The following preprocessing and augmentation techniques were used:
+The following preprocessing and augmentation techniques were applied:
 
 - Image resizing to 224 × 224 pixels.
 - Grayscale-to-RGB conversion.
 - Stratified train-validation-test splitting.
-- Rotation.
+- Image rotation.
 - Horizontal flipping.
 - Vertical flipping.
 - Brightness adjustment.
 - Noise addition.
 
-## 🧠 Models Evaluated
+These techniques were used to prepare the ultrasound images for model training and evaluation.
+
+## 🧠 Models Implemented
 
 ### 1. YOLOv8 Classification
-A YOLO-based image classification architecture used as one of the baseline models.
+Implemented as one of the baseline architectures for evaluating multi-class ovarian disease classification.
 
 ### 2. YOLOv11 Classification
-Evaluated to compare classification performance against YOLOv8.
+Evaluated to investigate improvements in classification performance compared with the other architectures.
 
 ### 3. YOLOv12 Classification
-Included in the comparative evaluation to analyze its performance on the dataset.
+Included in the comparative study to analyze its classification performance on the MMOTU dataset.
 
-## 📊 Model Performance
+## 📊 Experimental Results
 
-The models were evaluated using the following metrics:
+The models were evaluated using:
 
 - Accuracy
 - Precision
@@ -90,14 +89,15 @@ The models were evaluated using the following metrics:
 | Model | Test Accuracy |
 |---|---:|
 | YOLOv8-cls | 70.14% |
-| YOLOv11-cls | **77.08%** |
+| **YOLOv11-cls** | **77.08%** |
 | YOLOv12-cls | 53.47% |
 
-### Key Finding
+### Key Findings
 
-YOLOv11-cls achieved the highest reported test accuracy of **77.08%**, outperforming YOLOv8-cls and YOLOv12-cls in the reported comparison.
-
-This makes YOLOv11-cls the best-performing architecture among the three models evaluated in this experiment.
+- YOLOv11-cls achieved the highest reported test accuracy of 77.08%.
+- YOLOv8-cls achieved a test accuracy of 70.14%.
+- YOLOv12-cls achieved a test accuracy of 53.47%.
+- YOLOv11-cls demonstrated the best performance among the three evaluated architectures.
 
 ## 📁 Repository Structure
 
@@ -119,25 +119,25 @@ Ovarian-Disease-Classification/
 
 ## 🛠️ Technologies Used
 
-| Technology | Application |
+| Technology | Purpose |
 |---|---|
-| Python | Programming language |
+| Python | Model development |
 | YOLOv8 | Image classification |
 | YOLOv11 | Image classification |
 | YOLOv12 | Image classification |
-| Jupyter Notebook | Model development and experimentation |
-| Deep Learning | Model training and evaluation |
+| Deep Learning | Model training |
 | Computer Vision | Ultrasound image analysis |
-| MMOTU Dataset | Model training and evaluation |
+| Jupyter Notebook | Experimentation and evaluation |
+| MMOTU Dataset | Dataset for classification |
 
-## ▶️ Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
-- Python
+- Python 3.x
 - Jupyter Notebook or Google Colab
-- Access to the MMOTU dataset
-- Required YOLO and deep learning dependencies
+- Required Python dependencies
+- MMOTU dataset
 
 ### Clone the Repository
 
@@ -150,26 +150,26 @@ cd Ovarian-Disease-Classification
 
 Open the notebooks using Jupyter Notebook or Google Colab.
 
-Recommended execution order:
+Recommended order:
 
 1. `v8_model.ipynb`
 2. `yolov11_and_12_models_.ipynb`
 3. `evaluation_metrics_of_all_splits_.ipynb`
 4. `Results_yolo.ipynb`
 
-Configure the dataset paths and dependencies according to your execution environment before running the notebooks.
+Configure the dataset paths and required dependencies in the notebooks before execution.
 
-## 📄 Research Publication
+## 📄 Research Documentation
 
-**Title:** A Comparative Study of YOLO-Based Models for Multi-Class Ovarian Disease Classification
+The repository includes the accompanying research paper:
 
-The accompanying research paper discusses the comparative evaluation of YOLO-based classification architectures using ovarian ultrasound imaging.
+`Ovarian_Disease_Classification.pdf`
 
-Refer to `Ovarian_Disease_Classification.pdf` for the research documentation.
+It documents the comparative study of YOLO-based architectures for multi-class ovarian disease classification.
 
 ## 👩‍💻 Project Authors
 
-This is a collaborative research project developed by:
+This collaborative project was developed by:
 
 - M. Sai Meghana
 - K. L. Anvitha
@@ -178,8 +178,8 @@ This is a collaborative research project developed by:
 
 ## ⚠️ Disclaimer
 
-This project is intended for academic and research purposes only. The experimental results do not establish clinical diagnostic accuracy. The models are not intended to replace professional medical evaluation or clinical diagnosis.
+This project is intended for academic and research purposes only. The reported experimental results are not a substitute for clinical validation, professional medical evaluation or diagnosis.
 
 ---
 
-**Keywords:** Ovarian Disease Classification | YOLO | Deep Learning | Computer Vision | Medical Image Analysis | Ultrasound Imaging | MMOTU Dataset
+**Ovarian Disease Classification Using YOLO | Deep Learning • Computer Vision • Medical Image Analysis**
